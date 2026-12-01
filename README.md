@@ -26,3 +26,9 @@ An automated AI video creation project built with Python and AI tools.
 
 - Email: gabrielduteixeira062008@gmail.com
 - GitHub: [@Teixeira1221](https://github.com/Teixeira1221)
+
+### GitHub Statistics
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Teixeira1221&show_icons=true&theme=transparent&hide_border=true)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Teixeira1221&layout=compact&theme=transparent&hide_border=true)
